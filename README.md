@@ -6,7 +6,7 @@ WinMonitor is a native, lightweight system utility designed to interact directly
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 Unlike standard task managers that rely on high-level abstractions, WinMonitor utilizes low-level system calls to retrieve real-time data from the OS kernel. It demonstrates core operating system concepts such as:
 * Process Control Block (PCB) Inspection
@@ -15,7 +15,7 @@ Unlike standard task managers that rely on high-level abstractions, WinMonitor u
 * I/O Subsystem Monitoring
 * Network Socket Management
 
-## 🛠 Features
+##  Features
 
 ### 1. Process Management
 * Enumeration: Lists all active processes using system snapshotting (CreateToolhelp32Snapshot).
@@ -36,7 +36,7 @@ Unlike standard task managers that rely on high-level abstractions, WinMonitor u
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 * Language: C++ (Standard 17)
 * Platform: Windows (x64/x86)
@@ -49,10 +49,11 @@ Unlike standard task managers that rely on high-level abstractions, WinMonitor u
 ---
 
 
-## 🧠 Technical Highlights 
+##  Technical Highlights 
 
 * Snapshot Mechanism: Uses CreateToolhelp32Snapshot to iterate through the kernel's double-linked lists of processes and threads.
 * Access Rights: Manages security tokens using OpenProcess with specific flags (e.g., PROCESS_VM_READ, PROCESS_TERMINATE).
 * Network Byte Order: Manages Endianness conversion (Big-Endian to Little-Endian) for network ports using ntohs and IP conversion using inet_ntop.
 
 ---
+
